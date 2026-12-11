@@ -14,7 +14,9 @@ From version 2.0.0 the packages target .NET 10 (`net10.0`) only. Projects on .NE
 
 | Package | Latest Stable |
 | --- | --- |
+| [Appy.Configuration](https://www.nuget.org/packages/Appy.Configuration) | [![Nuget Package](https://img.shields.io/nuget/v/Appy.Configuration)](https://www.nuget.org/packages/Appy.Configuration) |
 | [Appy.Configuration.1Password](https://www.nuget.org/packages/Appy.Configuration.1Password) | [![Nuget Package](https://img.shields.io/nuget/v/Appy.Configuration.1Password)](https://www.nuget.org/packages/Appy.Configuration.1Password) |
+| [Appy.Infrastructure.1Password](https://www.nuget.org/packages/Appy.Infrastructure.1Password) | [![Nuget Package](https://img.shields.io/nuget/v/Appy.Infrastructure.1Password)](https://www.nuget.org/packages/Appy.Infrastructure.1Password) |
 | [appy-op](https://www.nuget.org/packages/appy-op) | [![Nuget Package](https://img.shields.io/nuget/v/appy-op)](https://www.nuget.org/packages/appy-op) |
 | [appy-op (Docker Image)](https://hub.docker.com/r/appyway/appy-op/tags?page=1&ordering=last_updated) | [![Docker Image](https://img.shields.io/docker/v/appyway/appy-op?sort=semver)](https://hub.docker.com/r/appyway/appy-op/tags?page=1&ordering=last_updated) |
 
