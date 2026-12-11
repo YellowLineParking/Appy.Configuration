@@ -35,7 +35,7 @@ Each task is one commit. The `!` marks the breaking change.
   `NET10`. Test: `dotnet build src/build.csproj -c Release` has 0 warnings; per test project,
   `dotnet test` passes 43 (Infrastructure), 7 (Configuration) and 30 (Tool) on `net10.0` only;
   `git grep -n -E "net8|net9|NET8|NET9" -- src` is empty.
-- [ ] 2. `build: start versions at 2.0`: `MinVerMinimumMajorMinor` 2.0 in
+- [x] 2. `build: start versions at 2.0`: `MinVerMinimumMajorMinor` 2.0 in
   `src/Directory.Build.targets` and `WithMinimumMajorMinor("2.0")` in `build.cake`. Test:
   `dotnet cake` logs `2.0.0-preview.0.N` and the `.nupkg` names match it.
 - [ ] 3. `build: validate packages against 1.3.1`: `EnablePackageValidation` and
