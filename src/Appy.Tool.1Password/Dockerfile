@@ -47,6 +47,6 @@ COPY --from=publish /app/publish .
 
 ENTRYPOINT ["dotnet", "Appy.Tool.1Password.dll"]
 
-# docker build . -f src/Appy.Tool.1Password/Dockerfile -t appy-op:1.0.0
-# docker run --rm -it -e "HOME=$HOME" -v "$HOME:$HOME" -p 6000:6000 --name appytest appy-op:1.0.0 -s -vt Development -env DEV -a -api 6000
+# docker build . -f src/Appy.Tool.1Password/Dockerfile -t appy-op:2.0.0
+# docker run --rm -it -e "HOME=$HOME" -v "$HOME:$HOME" -p 6000:6000 --name appytest appy-op:2.0.0 -s -vt Development -env DEV -a -api 6000
 

@@ -14,9 +14,9 @@ From version 2.0.0 the packages target .NET 10 (`net10.0`) only. Projects on .NE
 
 | Package | Latest Stable |
 | --- | --- |
-| [Appy.Configuration.1Password](https://www.nuget.org/packages/Appy.Configuration.1Password) | [![Nuget Package](https://img.shields.io/badge/nuget-1.3.1-blue.svg)](https://www.nuget.org/packages/Appy.Configuration.1Password) |
-| [appy-op](https://www.nuget.org/packages/appy-op) | [![Nuget Package](https://img.shields.io/badge/nuget-1.3.1-blue.svg)](https://www.nuget.org/packages/appy-op) 
-| [appy-op (Docker Image)](https://hub.docker.com/r/appyway/appy-op/tags?page=1&ordering=last_updated) | [![Docker Image](https://img.shields.io/badge/docker-1.3.1-blue.svg)](https://hub.docker.com/r/appyway/appy-op/tags?page=1&ordering=last_updated)
+| [Appy.Configuration.1Password](https://www.nuget.org/packages/Appy.Configuration.1Password) | [![Nuget Package](https://img.shields.io/nuget/v/Appy.Configuration.1Password)](https://www.nuget.org/packages/Appy.Configuration.1Password) |
+| [appy-op](https://www.nuget.org/packages/appy-op) | [![Nuget Package](https://img.shields.io/nuget/v/appy-op)](https://www.nuget.org/packages/appy-op) |
+| [appy-op (Docker Image)](https://hub.docker.com/r/appyway/appy-op/tags?page=1&ordering=last_updated) | [![Docker Image](https://img.shields.io/docker/v/appyway/appy-op?sort=semver)](https://hub.docker.com/r/appyway/appy-op/tags?page=1&ordering=last_updated) |
 
 ## Table of Contents
 
@@ -50,7 +50,7 @@ PM> Install-Package Appy.Configuration.1Password
 When you install the package, it should be added to your _csproj_ file. Alternatively, you can add it directly by adding:
 
 ```xml
-<PackageReference Include="Appy.Configuration.1Password" Version="1.3.1" />
+<PackageReference Include="Appy.Configuration.1Password" Version="2.0.0" />
 ```
 
 Let's imagine we have a configuration file like the following appsettings.json file:
