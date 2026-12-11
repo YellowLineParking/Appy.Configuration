@@ -17,6 +17,7 @@ var taskConfigManager = new ProjectTaskConfigurationManager();
 var projectDescriptors = ProjectLoader.Load(Context, configFilePath, basePath, configuration).Projects;
 var version = MinVer(settings => settings
     .WithDefaultPreReleasePhase("preview")
+    .WithMinimumMajorMinor("2.0")
     .WithVerbosity(MinVerVerbosity.Info));
 
 ////////////////////////////////////////////////////////////////
