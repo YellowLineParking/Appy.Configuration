@@ -25,7 +25,7 @@
     <PackageProjectUrl>https://github.com/YellowLineParking/Appy.Configuration</PackageProjectUrl>
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
     <PackageReleaseNotes>https://github.com/YellowLineParking/Appy.Configuration/releases</PackageReleaseNotes>
-    <PackageTags>NET9;NET8;configuration;providers;cli;tools</PackageTags>
+    <PackageTags>NET10;configuration;providers;cli;tools</PackageTags>
   </PropertyGroup>
 
   <PropertyGroup>

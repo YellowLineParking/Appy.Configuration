@@ -27,7 +27,7 @@ or behaviour change is intended.
 
 Each task is one commit. The `!` marks the breaking change.
 
-- [ ] 1. `feat!: target net10.0 only`: `<TargetFramework>net10.0</TargetFramework>` in
+- [x] 1. `feat!: target net10.0 only`: `<TargetFramework>net10.0</TargetFramework>` in
   `Appy.Configuration`, `Appy.Infrastructure.1Password`, `Appy.Configuration.1Password`,
   `Appy.TestTools` and `Appy.Infrastructure.1Password.Tests` (drop the duplicate `<Nullable>` in
   `Appy.Infrastructure.1Password`). `Directory.Packages.props`: delete the seven `net8.0` and seven
