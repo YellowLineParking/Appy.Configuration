@@ -46,7 +46,7 @@ Each task is one commit. The `!` marks the breaking change.
   `dotnet pack -c Release -p:ApiCompatGenerateSuppressionFile=true`, with only those PKV006 entries makes it pass (green);
   removing a public type fails with CP0001 (revert it). Each `.nupkg` holds `lib/net10.0` only and a
   `net10.0` dependency group only.
-- [ ] 4. `ci: install only the global.json SDK`: remove the `dotnet-version` list (8.0.x, 9.0.x,
+- [x] 4. `ci: install only the global.json SDK`: remove the `dotnet-version` list (8.0.x, 9.0.x,
   10.0.x) from `ci.yaml` (`build-os`) and `publish.yaml`. Test: PR checks green on Windows, macOS
   and the Linux Docker job.
 - [ ] 5. `docs: note net10.0-only support`: README states 2.0.0 targets `net10.0` only and that
