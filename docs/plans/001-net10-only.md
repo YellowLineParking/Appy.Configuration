@@ -49,7 +49,7 @@ Each task is one commit. The `!` marks the breaking change.
 - [x] 4. `ci: install only the global.json SDK`: remove the `dotnet-version` list (8.0.x, 9.0.x,
   10.0.x) from `ci.yaml` (`build-os`) and `publish.yaml`. Test: PR checks green on Windows, macOS
   and the Linux Docker job.
-- [ ] 5. `docs: note net10.0-only support`: README states 2.0.0 targets `net10.0` only and that
+- [x] 5. `docs: note net10.0-only support`: README states 2.0.0 targets `net10.0` only and that
   net8.0/net9.0 projects stay on 1.3.1; this plan's status. Test: the README links resolve.
 
 ## Behavior

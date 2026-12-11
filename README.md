@@ -8,6 +8,8 @@ Configuration providers for Dotnet.
 
 The latest supported version of 1Password CLI is 2.32.1. In case you want to use 1Password CLI 1, install version 0.11.0 for any of the Appy packages.
 
+From version 2.0.0 the packages target .NET 10 (`net10.0`) only. Projects on .NET 8 or .NET 9 should stay on version 1.3.1.
+
 ## Configuration Providers
 
 | Package | Latest Stable |
