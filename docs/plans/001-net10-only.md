@@ -81,6 +81,8 @@ only; net8.0/net9.0 stay on 1.3.1). After 2.0.0 is on nuget.org: `docs(readme): 
 version to 2.0.0` (badges, install snippet), move `PackageValidationBaselineVersion` to 2.0.0 and
 delete the suppression files. Package validation stays enabled.
 
+Done: README badges read the latest version from nuget.org and Docker Hub, the install snippet uses 2.0.0, the baseline is 2.0.0 and the suppression files are gone.
+
 ## Key Files
 
 ```
