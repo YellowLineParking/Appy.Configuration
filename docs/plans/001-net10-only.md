@@ -1,6 +1,6 @@
 # Target net10.0 only
 
-- **Status:** Planned
+- **Status:** In progress
 - **Branch:** `chore/net10-only`
 
 ## Summary
@@ -18,7 +18,9 @@ or behaviour change is intended.
 | Release 2.0.0, `MinVerMinimumMajorMinor` 2.0 (MSBuild and `build.cake`) | Dropping frameworks is a SemVer major. The `1.3.1` tag is not in `master`'s history, so MinVer on `master` computes `1.2.1-preview.0.N`. With the minimum, previews read `2.0.0-preview.0.N`. | Re-tag 1.3.1 on `master`: rewrites a published release tag. |
 | Package validation against 1.3.1 for the three libraries | 1.3.1 ships `net10.0`, so ApiCompat guards the `net10.0` API. Only PKV006 for `net8.0` and `net9.0` is suppressed. | None: a TFM or API drop could ship silently. Validate `appy-op` too: a tool package has no library API. |
 | CI installs only the SDK in `global.json` | The 8.0.x and 9.0.x runtimes only served the dropped test targets. The Docker job already does this. | Keep them: unused installs. |
-| README notes the break; no CHANGELOG | The repo keeps release notes in GitHub releases (`PackageReleaseNotes`). | Add a CHANGELOG: a second place to maintain. |
+| README and the 2.0.0 GitHub release notes note the break; no CHANGELOG | The repo keeps release notes in GitHub releases (`PackageReleaseNotes`). | Add a CHANGELOG: a second place to maintain. |
+| Package validation stays on permanently | After 2.0.0 ships, the baseline moves to 2.0.0 and the suppression files go. | Remove it after 2.0.0: API breaks could ship silently again. |
+| Plans live in `docs/plans` only; no `docs/Architecture.md` | The repo is small; the README is its overview. | Add an Architecture.md to link plans: more docs to keep current. |
 | Out of scope | Package upgrades, `actions/cache@v3` in `ci.yaml`, a `nuget.config`. | Change them now: unrelated to the framework drop. |
 
 ## Tasks
@@ -74,8 +76,10 @@ Each task is one commit. The `!` marks the breaking change.
 
 ## Release
 
-After 2.0.0 is on nuget.org: `docs(readme): change package version to 2.0.0` (badges, install
-snippet), move `PackageValidationBaselineVersion` to 2.0.0 and delete the suppression files.
+After merge, a maintainer tags `2.0.0` on `master` and writes the GitHub release notes (net10.0
+only; net8.0/net9.0 stay on 1.3.1). After 2.0.0 is on nuget.org: `docs(readme): change package
+version to 2.0.0` (badges, install snippet), move `PackageValidationBaselineVersion` to 2.0.0 and
+delete the suppression files. Package validation stays enabled.
 
 ## Key Files
 
