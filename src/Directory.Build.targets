@@ -6,4 +6,12 @@
       <MinVerVerbosity>normal</MinVerVerbosity>
     </PropertyGroup>
   </Target>
+
+  <PropertyGroup Label="Package Validation" Condition="'$(IsPackable)' != 'false' And '$(IsTestProject)' != 'true' And '$(PackAsTool)' != 'true'">
+    <EnablePackageValidation>true</EnablePackageValidation>
+    <PackageValidationBaselineVersion>1.3.1</PackageValidationBaselineVersion>
+  </PropertyGroup>
+
+  <!-- Package validation reads the .nupkg path from _GetOutputItemsFromPack; MinVer must set the version first. -->
+  <Target Name="MinVerBeforePackOutputs" BeforeTargets="_GetOutputItemsFromPack" DependsOnTargets="MinVer" />
 </Project>

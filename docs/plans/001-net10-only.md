@@ -38,7 +38,7 @@ Each task is one commit. The `!` marks the breaking change.
 - [x] 2. `build: start versions at 2.0`: `MinVerMinimumMajorMinor` 2.0 in
   `src/Directory.Build.targets` and `WithMinimumMajorMinor("2.0")` in `build.cake`. Test:
   `dotnet cake` logs `2.0.0-preview.0.N` and the `.nupkg` names match it.
-- [ ] 3. `build: validate packages against 1.3.1`: `EnablePackageValidation` and
+- [x] 3. `build: validate packages against 1.3.1`: `EnablePackageValidation` and
   `PackageValidationBaselineVersion` 1.3.1 in `src/Directory.Build.targets` for packable libraries
   (not `PackAsTool`), with the MinVer version set before NuGet computes the package path. Test:
   pack fails with PKV006 for `net8.0` and `net9.0` (red); a
